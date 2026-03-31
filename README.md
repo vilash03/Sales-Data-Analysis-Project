@@ -25,7 +25,7 @@ This project analyzes sales data to uncover insights and trends using Python, SQ
 * Top products contribute major revenue
 
 ## 📷 Dashboard Preview
-<img width="1920" height="1080" alt="Screenshot 2026-03-31 191748" src="https://github.com/user-attachments/assets/bd163b51-54ef-49c7-b4fb-59db2209e366" />
+<img width="1164" height="669" alt="Screenshot 2026-03-31 191748" src="https://github.com/user-attachments/assets/a532ef0c-4654-4a30-a602-d2f626b07ca8" />
 
 ## 🚀 Author
 Vilas
